@@ -1,0 +1,7 @@
+.git
+bin
+outputs
+__pycache__
+python
+*.csv
+*.json

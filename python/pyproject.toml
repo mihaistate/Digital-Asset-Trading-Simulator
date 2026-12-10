@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "digital-asset-strategy"
+version = "0.1.0"
+requires-python = ">=3.11"
+description = "Strategies and backtesting for the Go paper trading engine"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["strategy*"]

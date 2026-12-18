@@ -1,6 +1,21 @@
 # Digital Asset Trading Simulator
 
-A complete paper-trading application with a Go execution backend and a Python algorithm/research package. One BTC-USD spot account connects market data, a local order book, order management, simulated fills, portfolio accounting and risk limits. A browser dashboard shows the whole flow.
+A complete paper-trading application with a Go execution backend and a Python algorithm package. One BTC-USD spot account connects market data, a local order book, order management, simulated fills, portfolio accounting and risk limits. A browser dashboard shows the whole flow.
+
+
+## FastAPI strategy service
+
+The Python component exposes a strategy evaluation, spot backtesting and a Go-engine gateway using FastAPI, Pydantic and HTTPX. Run `python3 -m pip install -r python/requirements-dev.txt` in a virtual environment:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r python/requirements-dev.txt
+
+python -m uvicorn strategy.api.main:app --app-dir python --port 8000
+```
+
+Open **http://127.0.0.1:8000/docs**. The Go dashboard is on port 8080. To compute live runner signals through FastAPI, use `PYTHONPATH=python python -m strategy.runner --signal-url http://127.0.0.1:8000` after starting both servers. 
 
 
 ## Run the demo
@@ -30,7 +45,7 @@ $env:PYTHONPATH="python"
 python -m strategy.runner
 ```
 
-There are no Python runtime dependencies. Installing `python/` as a package is optional (`python -m pip install -e ./python`); then PYTHONPATH is unnecessary.
+The FastAPI service requires the dependencies in `python/requirements.txt`; test dependencies are in `python/requirements-dev.txt`. Installing `python/` as a package is optional (`python -m pip install -e ./python`); then PYTHONPATH is unnecessary.
 
 ## Docker
 

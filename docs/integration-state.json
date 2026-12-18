@@ -1,0 +1,297 @@
+{
+  "product": "BTC-USD",
+  "sequence": 38,
+  "mode": "demo",
+  "connected": true,
+  "ready": true,
+  "stale": false,
+  "halted": false,
+  "feed_message": "snapshot synchronized",
+  "updated_at": "2026-10-24T00:28:23.293909494+08:00",
+  "bids": [
+    {
+      "price": "60070.69",
+      "quantity": "0.04500000",
+      "available": "0.04500000"
+    },
+    {
+      "price": "60069.69",
+      "quantity": "0.05000000",
+      "available": "0.05000000"
+    },
+    {
+      "price": "60068.69",
+      "quantity": "0.05500000",
+      "available": "0.05500000"
+    },
+    {
+      "price": "60067.69",
+      "quantity": "0.06000000",
+      "available": "0.06000000"
+    },
+    {
+      "price": "60066.69",
+      "quantity": "0.03000000",
+      "available": "0.03000000"
+    },
+    {
+      "price": "60065.69",
+      "quantity": "0.03500000",
+      "available": "0.03500000"
+    },
+    {
+      "price": "60064.69",
+      "quantity": "0.04000000",
+      "available": "0.04000000"
+    },
+    {
+      "price": "60063.69",
+      "quantity": "0.04500000",
+      "available": "0.04500000"
+    },
+    {
+      "price": "60062.69",
+      "quantity": "0.05000000",
+      "available": "0.05000000"
+    },
+    {
+      "price": "60061.69",
+      "quantity": "0.05500000",
+      "available": "0.05500000"
+    },
+    {
+      "price": "60060.69",
+      "quantity": "0.06000000",
+      "available": "0.06000000"
+    },
+    {
+      "price": "60059.69",
+      "quantity": "0.03000000",
+      "available": "0.03000000"
+    },
+    {
+      "price": "60058.69",
+      "quantity": "0.03500000",
+      "available": "0.03500000"
+    },
+    {
+      "price": "60057.69",
+      "quantity": "0.04000000",
+      "available": "0.04000000"
+    },
+    {
+      "price": "60056.69",
+      "quantity": "0.04500000",
+      "available": "0.04500000"
+    }
+  ],
+  "asks": [
+    {
+      "price": "60072.69",
+      "quantity": "0.04500000",
+      "available": "0.04500000"
+    },
+    {
+      "price": "60073.69",
+      "quantity": "0.05000000",
+      "available": "0.05000000"
+    },
+    {
+      "price": "60074.69",
+      "quantity": "0.05500000",
+      "available": "0.05500000"
+    },
+    {
+      "price": "60075.69",
+      "quantity": "0.06000000",
+      "available": "0.06000000"
+    },
+    {
+      "price": "60076.69",
+      "quantity": "0.03000000",
+      "available": "0.03000000"
+    },
+    {
+      "price": "60077.69",
+      "quantity": "0.03500000",
+      "available": "0.03500000"
+    },
+    {
+      "price": "60078.69",
+      "quantity": "0.04000000",
+      "available": "0.04000000"
+    },
+    {
+      "price": "60079.69",
+      "quantity": "0.04500000",
+      "available": "0.04500000"
+    },
+    {
+      "price": "60080.69",
+      "quantity": "0.05000000",
+      "available": "0.05000000"
+    },
+    {
+      "price": "60081.69",
+      "quantity": "0.05500000",
+      "available": "0.05500000"
+    },
+    {
+      "price": "60082.69",
+      "quantity": "0.06000000",
+      "available": "0.06000000"
+    },
+    {
+      "price": "60083.69",
+      "quantity": "0.03000000",
+      "available": "0.03000000"
+    },
+    {
+      "price": "60084.69",
+      "quantity": "0.03500000",
+      "available": "0.03500000"
+    },
+    {
+      "price": "60085.69",
+      "quantity": "0.04000000",
+      "available": "0.04000000"
+    },
+    {
+      "price": "60086.69",
+      "quantity": "0.04500000",
+      "available": "0.04500000"
+    }
+  ],
+  "spread": "2.00",
+  "mid": "60071.69",
+  "portfolio": {
+    "cash": "100001.07",
+    "reserved_cash": "0.00",
+    "available_cash": "100001.07",
+    "position": "0.00000000",
+    "reserved_position": "0.00000000",
+    "cost_basis": "0.00",
+    "realized_pnl": "1.07",
+    "unrealized_pnl": "0.00",
+    "equity": "100001.07",
+    "fees": "6.04"
+  },
+  "orders": [
+    {
+      "id": "ord-000001",
+      "client_order_id": "sma-30013fa225df454c9f43dbaaa7392ae4",
+      "side": "buy",
+      "type": "market",
+      "source": "python-sma",
+      "quantity": "0.05000000",
+      "filled_quantity": "0.05000000",
+      "limit_price": "0.00",
+      "status": "FILLED",
+      "created_at": "2026-10-23T16:28:16.063430652Z"
+    },
+    {
+      "id": "ord-000002",
+      "client_order_id": "sma-724ad7b474d64a13801067232e1c4616",
+      "side": "sell",
+      "type": "market",
+      "source": "python-sma",
+      "quantity": "0.05000000",
+      "filled_quantity": "0.05000000",
+      "limit_price": "0.00",
+      "status": "FILLED",
+      "created_at": "2026-10-23T16:28:21.544428745Z"
+    }
+  ],
+  "fills": [
+    {
+      "id": "fill-000001",
+      "order_id": "ord-000001",
+      "side": "buy",
+      "price": "60049.41",
+      "quantity": "0.04000000",
+      "fee": "2.41",
+      "time": "2026-10-23T16:28:16.063438984Z"
+    },
+    {
+      "id": "fill-000002",
+      "order_id": "ord-000001",
+      "side": "buy",
+      "price": "60050.41",
+      "quantity": "0.01000000",
+      "fee": "0.61",
+      "time": "2026-10-23T16:28:16.063441838Z"
+    },
+    {
+      "id": "fill-000003",
+      "order_id": "ord-000002",
+      "side": "sell",
+      "price": "60192.35",
+      "quantity": "0.04500000",
+      "fee": "2.71",
+      "time": "2026-10-23T16:28:21.544435766Z"
+    },
+    {
+      "id": "fill-000004",
+      "order_id": "ord-000002",
+      "side": "sell",
+      "price": "60191.35",
+      "quantity": "0.00500000",
+      "fee": "0.31",
+      "time": "2026-10-23T16:28:21.544447113Z"
+    }
+  ],
+  "events": [
+    {
+      "id": 4,
+      "type": "ORDER_ACCEPTED",
+      "order_id": "ord-000001",
+      "message": "request validated",
+      "time": "2026-10-23T16:28:16.063431473Z"
+    },
+    {
+      "id": 5,
+      "type": "FILL",
+      "order_id": "ord-000001",
+      "message": "buy 0.04000000 BTC @ 60049.41",
+      "time": "2026-10-23T16:28:16.063441147Z"
+    },
+    {
+      "id": 6,
+      "type": "FILL",
+      "order_id": "ord-000001",
+      "message": "buy 0.01000000 BTC @ 60050.41",
+      "time": "2026-10-23T16:28:16.06344294Z"
+    },
+    {
+      "id": 29,
+      "type": "ORDER_ACCEPTED",
+      "order_id": "ord-000002",
+      "message": "request validated",
+      "time": "2026-10-23T16:28:21.544429576Z"
+    },
+    {
+      "id": 30,
+      "type": "FILL",
+      "order_id": "ord-000002",
+      "message": "sell 0.04500000 BTC @ 60192.35",
+      "time": "2026-10-23T16:28:21.544437819Z"
+    },
+    {
+      "id": 31,
+      "type": "FILL",
+      "order_id": "ord-000002",
+      "message": "sell 0.00500000 BTC @ 60191.35",
+      "time": "2026-10-23T16:28:21.544448084Z"
+    }
+  ],
+  "risk": {
+    "initial_cash_cents": 10000000,
+    "max_order_notional_cents": 1000000,
+    "max_position_satoshis": 50000000,
+    "fee_bps": 10,
+    "slippage_bps": 100,
+    "max_open_orders": 20,
+    "max_records": 10000,
+    "stale_after_ns": 5000000000
+  }
+}
